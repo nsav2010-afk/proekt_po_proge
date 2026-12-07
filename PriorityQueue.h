@@ -1,6 +1,6 @@
 #pragma once
 #include <stdexcept>
-
+//используем свою кучу т.к. и вставка и удаление работают за o(log(n)), поиск максимума за o(1)
 using namespace std;
 
 class PriorityQueue {
